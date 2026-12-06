@@ -13,3 +13,7 @@ def is_palindrome(s):
 def digit_sum(n):
     """Сума цифр числа."""
     return sum(int(c) for c in str(abs(n)))
+
+def is_even(n):
+    """Чи є число парним."""
+    return n % 2 == 0
