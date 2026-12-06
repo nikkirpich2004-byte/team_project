@@ -1,6 +1,6 @@
-def factorial(n):
-    """Факторіал числа n."""
-    result = 1
-    for i in range(2, n + 1):
-        result *= i
-    return result
+def gcd(a, b):
+    """Найбільший спільний дільник (алгоритм Евкліда)."""
+    while b:
+        a, b = b, a % b
+    return a
+
